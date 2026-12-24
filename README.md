@@ -1,7 +1,5 @@
 # Assignment 3 – Disparate Impact Audit of the COMPAS Model
 Name: Rafay Raza  
-GWID: G40856805
-
 ## Purpose of the Analysis
 The purpose of this analysis is to conduct a disparate impact audit of a logistic regression risk model trained on the COMPAS two-year recidivism dataset. The audit evaluates whether the model produces fair outcomes across racial and sex groups by computing standard fairness metrics including Adverse Impact Ratio (AIR), Marginal Effect (ME), and Standardised Mean Difference (SMD) using the solas-ai library. Error-rate disparities (FPR and FNR) are tested for statistical significance using two-proportion z-tests. An intersectional subgroup analysis (race × sex) is also conducted, and findings are summarised in a compliance memo addressed to a hypothetical regulatory authority.
 
